@@ -29,24 +29,50 @@ window.TEAM_MEMBERS = [
     photo: "https://choisuyeon.github.io/assets/images/profile2.jpg",
     link: "https://choisuyeon.github.io/",
     email: "suyeon.choi@snu.ac.kr",
-    facePosition: { left: 62, top: 50, size: 8 }
+    facePosition: { left: 38, top: 50, size: 8 }
   },
   {
     id: "jinwoo",
     name: "Jinwoo Lee",
-    role: "Incoming Graduate Student",
+    role: "Graduate Student",
     photo: "team/photos/JinwooLee.jpg",
     photoStyle: "transform: scale(1.45); transform-origin: 50% 15%;",
     link: "https://www.linkedin.com/in/jinwoo-lee-6424281aa",
-    facePosition: { left: 38, top: 50, size: 8 }
+    facePosition: { left: 62, top: 50, size: 8 }
   },
   {
     id: "yujin",
     name: "Yujin Kim",
-    role: "Incoming Graduate Student",
+    role: "Graduate Student",
     photo: "team/photos/YujinKim.jpg",
     link: "https://yuzzznh.github.io/",
-    facePosition: { left: 50, top: 45, size: 10 }
+    facePosition: { left: 50, top: 50, size: 8 }
+  },
+  {
+    id: "junseo",
+    name: "Junseo Oh",
+    role: "Intern",
+    photo: "team/photos/JunseoOh.jpg?v=2",
+    link: "https://pietis.github.io/"
+  },
+  {
+    id: "minsoo",
+    name: "Minsoo Im",
+    role: "Intern",
+    photo: "team/photos/MinsooIm.jpg?v=1",
+    link: "https://min-5214.github.io/"
+  },
+  {
+    id: "sungmo",
+    name: "Sungmo Cho",
+    role: "Intern",
+    photo: "team/photos/SungmoCho.jpg?v=1"
+  },
+  {
+    id: "yoonho",
+    name: "Yoonho Nam",
+    role: "Intern",
+    photo: "team/photos/YoonhoNam.jpg?v=4"
   }
 ];
 

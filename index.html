@@ -998,8 +998,8 @@
   </script>
   <script src="data/publications.js?v=20261103a"></script>
   <script src="data/news.js"></script>
-  <script src="data/teaching.js"></script>
-  <script src="data/team.js"></script>
+  <script src="data/teaching.js?v=20261218b"></script>
+  <script src="data/team.js?v=20261221b"></script>
   <script src="data/flip.js"></script>
   <script src="data/teaser-hero.js"></script>
   <script>
@@ -1325,7 +1325,7 @@
 
       function renderTeachingCards() {
         if (!teachingCardsRoot) return;
-        var rows = Array.isArray(window.HOME_TEACHING) ? window.HOME_TEACHING : [];
+        var rows = (Array.isArray(window.HOME_TEACHING) ? window.HOME_TEACHING : []).filter(function(r) { return r.homeVisible !== false; });
         teachingCardsRoot.innerHTML = "";
         rows.forEach(function(item, idx) {
           var card = document.createElement('article');
@@ -1927,8 +1927,16 @@
           node.style.marginTop = '-' + (d / 2) + 'px';
         });
       }
+      // People who are not in the group photo yet get an auto spot spread
+      // across the middle of the photo, so every profile flies in/out of it.
+      var unplaced = members.filter(function(m) { return !m.facePosition; });
       members.forEach(function(m) {
-        var fp = m.facePosition || { left: 50, top: 50, size: 8 };
+        var fp = m.facePosition;
+        if (!fp) {
+          var i = unplaced.indexOf(m), n = unplaced.length;
+          // Same 12% spacing as the people in the photo, centered under them.
+          fp = { left: 50 + 12 * (i - (n - 1) / 2), top: 72, size: 8 };
+        }
         var el = document.createElement('div');
         el.className = 'face-overlay';
         el.style.left = fp.left + '%';

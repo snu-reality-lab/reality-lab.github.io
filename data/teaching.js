@@ -1,5 +1,16 @@
 window.HOME_TEACHING = [
   {
+    year: 2027,
+    courseCode: "M1522.008200",
+    shortTitle: "Computational Imaging",
+    longTitle: "Computational Imaging",
+    shortMeta: "Spring 2027 \u00b7 SNU",
+    longMeta: "Spring 2027 \u00b7 Seoul National University",
+    description: "Inverse problems, computational cameras, differentiable optics, ...",
+    teaserImage: "https://engineering.stanford.edu/sites/default/files/styles/card_1900x950/public/media/image/resize_tfoe_wetzstein_0.jpg.webp?h=e4ba68eb&itok=EkGNOhMk",
+    link: "https://reality.snu.ac.kr/class/computational-imaging"
+  },
+  {
     year: 2026,
     courseCode: "4190.428",
     shortTitle: "Introduction to Machine Learning",
@@ -13,6 +24,7 @@ window.HOME_TEACHING = [
   },
   {
     year: 2026,
+    homeVisible: false,        // listed on /teaching/ only
     courseCode: "4190.762",
     shortTitle: "Computational Imaging",
     longTitle: "Topics in Computer Graphics - Computational Imaging",
@@ -20,6 +32,6 @@ window.HOME_TEACHING = [
     longMeta: "Spring 2026 · Seoul National University",
     description: "Inverse problems, computational cameras, differentiable optics, ...",
     teaserImage: "https://engineering.stanford.edu/sites/default/files/styles/card_1900x950/public/media/image/resize_tfoe_wetzstein_0.jpg.webp?h=e4ba68eb&itok=EkGNOhMk",
-    link: "https://reality.snu.ac.kr/class/computational-imaging"
+    link: "https://reality.snu.ac.kr/class/computational-imaging/2026/"
   }
 ];
